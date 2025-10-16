@@ -1,0 +1,47 @@
+# === Gradle ===
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# === IntelliJ IDEA / JetBrains ===
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# === Minecraft / Fabric ===
+run/
+logs/
+crash-reports/
+config/
+saves/
+resourcepacks/
+mods/
+usercache.json
+options.txt
+
+# === Proto / Generated code ===
+*.pb.go
+*.pb.cc
+*.pb.h
+*.pb.java
+*.pb.dart
+
+# === OS system files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Environment / Secrets ===
+.env
+*.env
+*.secret
+*.key
+
+# === Other build artifacts ===
+bin/
+dist/
+tmp/
+*.log
